@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Build and Dist
+build/
+dist/
+*.spec
+
+# Assets (opcional: se quiser que o usuário coloque as próprias imagens)
+# assets/*.png
+
+# IDEs
+.vscode/
+.idea/
+.gemini/

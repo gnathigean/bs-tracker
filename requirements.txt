@@ -1,0 +1,7 @@
+mss==9.0.1
+opencv-python==4.8.1.78
+numpy==1.26.0
+pytesseract==0.3.10
+easyocr==1.7.1
+psutil==5.9.6
+pywin32==306; sys_platform == 'win32'
